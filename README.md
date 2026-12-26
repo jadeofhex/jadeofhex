@@ -1,7 +1,7 @@
 <h1 align="center"><b>Ameed Bin Waheed</b></h1>
 
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f172a,50:6d28d9,100:22d3ee&height=200&section=header&text=Cybersecurity%20%7C%20AI%20Engineering&fontSize=34&fontColor=ffffff&animation=fadeIn" width="100%" alt="Cybersecurity and AI Engineering"/>
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f172a,50:6d28d9,100:22d3ee&height=200&section=header&text=Offsec%20%7C%20Offsec%20AI%20%7C%20Security%20Research&fontSize=34&fontColor=ffffff&animation=fadeIn" width="100%" alt="Offsec, Offsec AI and Security Research"/>
 </p>
 
 <p align="center">
@@ -38,12 +38,6 @@ I founded **The Impact Eye**, an initiative for cybersecurity, AI, research and 
 
 Independent research and vulnerability disclosure involving organizations and platforms such as **Tata Motors, Zerodha, Nykaa, Wibmo, HDFC Bank, CoinPoker, ClearTax, Authnhive and RateGain**.
 
-## 📊 3D Contribution City
-
-<p align="center">
-  <img src="https://ssr-contributions-svg.vercel.app/_/jadeofhex?chart=3dbar&format=svg&weeks=40&flatten=1&animation=wave&gap=0.6&scale=2" width="100%" alt="3D contribution city"/>
-</p>
-
 ## 📈 Live GitHub Stats
 
 <p align="center">
@@ -52,6 +46,12 @@ Independent research and vulnerability disclosure involving organizations and pl
 </p>
 <p align="center">
   <img src="https://streak-stats.demolab.com?user=jadeofhex&theme=tokyonight&hide_border=true" alt="Contribution streak"/>
+</p>
+
+## 📊 3D Contribution City
+
+<p align="center">
+  <img src="https://ssr-contributions-svg.vercel.app/_/jadeofhex?chart=3dbar&format=svg&weeks=40&flatten=1&animation=wave&gap=0.6&scale=2" width="100%" alt="3D contribution city"/>
 </p>
 
 ## 🔐 Research Focus
