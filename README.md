@@ -1,7 +1,7 @@
 <h1 align="center"><b>Ameed Bin Waheed</b></h1>
 
 <p align="center">
-  <img src="./assets/hero.svg" width="100%" alt="Ameed Bin Waheed: Cybersecurity Researcher, AI Engineer, Founder of The Impact Eye"/>
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f172a,50:6d28d9,100:22d3ee&height=200&section=header&text=Cybersecurity%20%7C%20AI%20Engineering&fontSize=34&fontColor=ffffff&animation=fadeIn" width="100%" alt="Cybersecurity and AI Engineering"/>
 </p>
 
 <p align="center">
@@ -41,26 +41,17 @@ Independent research and vulnerability disclosure involving organizations and pl
 ## 📊 3D Contribution City
 
 <p align="center">
-  <img src="./profile-3d-contrib/profile-night-rainbow.svg" width="100%" alt="3D contribution graph"/>
+  <img src="https://ssr-contributions-svg.vercel.app/_/jadeofhex?chart=3dbar&format=svg&weeks=40&flatten=1&animation=wave&gap=0.6&scale=2" width="100%" alt="3D contribution city"/>
 </p>
 
 ## 📈 Live GitHub Stats
 
 <p align="center">
-  <img src="./profile/stats.svg" height="180" alt="GitHub stats"/>
-  <img src="./profile/top-langs.svg" height="180" alt="Top languages"/>
+  <img src="https://github-stats-extended.vercel.app/api?username=jadeofhex&show_icons=true&theme=tokyonight&hide_border=true" height="180" alt="GitHub stats"/>
+  <img src="https://github-stats-extended.vercel.app/api/top-langs?username=jadeofhex&layout=compact&theme=tokyonight&hide_border=true" height="180" alt="Top languages"/>
 </p>
 <p align="center">
   <img src="https://streak-stats.demolab.com?user=jadeofhex&theme=tokyonight&hide_border=true" alt="Contribution streak"/>
-</p>
-
-## 🐍 Contribution Snake
-
-<p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="./profile/snake-dark.svg"/>
-    <img src="./profile/snake.svg" width="100%" alt="Snake eating my contributions"/>
-  </picture>
 </p>
 
 ## 🔐 Research Focus
