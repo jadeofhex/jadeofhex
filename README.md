@@ -1,7 +1,7 @@
 <h1 align="center"><b>Ameed Bin Waheed</b></h1>
 
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f172a,50:6d28d9,100:22d3ee&height=200&section=header&text=Offsec%20%7C%20Offsec%20AI%20%7C%20Security%20Research&fontSize=34&fontColor=ffffff&animation=fadeIn" width="100%" alt="Offsec, Offsec AI and Security Research"/>
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f172a,50:6d28d9,100:22d3ee&height=200&section=header&text=Offsec%20%7C%20Offsec%20AI%20%7C%20Security%20Research&fontSize=34&fontColor=ffffff&animation=fadeIn" width="100%" alt="Offsec | WAPT | Security Research"/>
 </p>
 
 <p align="center">
